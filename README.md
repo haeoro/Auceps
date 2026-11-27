@@ -8,9 +8,10 @@ A powerful keylogger designed and programmed by myself with the following featur
 2. Can write to a text file, and send data over a tcp
    socket concurrently. 
 
-3. Requires a relatively low amount of CPU usage
+3. Auceps performs exceptionally well on low end CPUs
+   allowing for more stealthier data collection. 
 
-4. Logs all keystrokes with 100% accuracy.
+5. Logs all keystrokes with 100% accuracy.
 
 # Flowchart
 <img width="402" height="501" alt="image" src="https://github.com/user-attachments/assets/c414d792-8bd9-49b0-9421-28295f8b9610" />
