@@ -8,8 +8,8 @@ A powerful keylogger designed and programmed by myself with the following featur
 2. Can write to a text file, and send data over a tcp
    socket concurrently. 
 
-3. Auceps performs exceptionally well on low end CPUs
-   allowing for more stealthier data collection. 
+3. **Auceps** runs with **minimal** CPU usage, tested
+   on a 4core CPU ranging from ≈0.1-0.3% usage.
 
 5. Logs all keystrokes with 100% accuracy.
 
