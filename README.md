@@ -1,17 +1,17 @@
 # Auceps
 A powerful keylogger designed and programmed by myself with the following features, 
 
-1. One of the coolest and most powerful features is
+•  One of the coolest and most powerful features is
    Auceps's ability to run in the background which
    allows for covert data collection.
 
-2. Can write to a text file, and send data over a tcp
+•  Can write to a text file, and send data over a tcp
    socket concurrently. 
 
-3. **Auceps** runs with **minimal** CPU usage, tested
+• **Auceps** runs with **minimal** CPU usage, tested
    on a 4core CPU ranging from ≈0.1-0.3% usage.
 
-5. Logs all keystrokes with 100% accuracy.
+• Logs all keystrokes with 100% accuracy.
 
 # Flowchart
 <img width="402" height="501" alt="image" src="https://github.com/user-attachments/assets/c414d792-8bd9-49b0-9421-28295f8b9610" />
