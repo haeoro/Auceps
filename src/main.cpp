@@ -100,6 +100,7 @@ int main()
     vkMaps.initializeMaps();
     while (true)
     {
+        Sleep(1);
         for (int i = 1; i < 254; i++)
         {
             int key = GetAsyncKeyState(i);
